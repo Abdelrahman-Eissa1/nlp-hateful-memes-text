@@ -34,6 +34,12 @@ Each pipeline was built step by step in NumPy, with scikit-learn only for the fi
 
 **What we learned:** on short, deliberately confounded meme texts, learned word vectors and a small neural network did not beat counting words. All models stay close to an AUROC of 0.62–0.64, because many memes are only hateful in combination with their picture. The text cannot tell them apart. The class bigram models were the weakest: they labelled only 7.6% of dev memes as hateful and stayed near chance on AUROC.
 
+## Team
+
+A two-student project at JKU Linz:
+- **Abdelrahman Eissa** ([@Abdelrahman-Eissa1](https://github.com/Abdelrahman-Eissa1))
+- **Teammate:** a fellow JKU student (name and GitHub link to be added)
+
 ## Notes
 
 - `src/` holds our implementations of the graded functions. The course notebooks (instructions, data loading, tests and plots) belong to the course and are not included, so the files are not meant to run on their own.
