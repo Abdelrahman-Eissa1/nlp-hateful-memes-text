@@ -36,9 +36,7 @@ Each pipeline was built step by step in NumPy, with scikit-learn only for the fi
 
 ## Team
 
-A two-student project at JKU Linz:
-- **Abdelrahman Eissa** ([@Abdelrahman-Eissa1](https://github.com/Abdelrahman-Eissa1))
-- **Teammate:** a fellow JKU student (name and GitHub link to be added)
+A two-student project at JKU Linz.
 
 ## Notes
 
